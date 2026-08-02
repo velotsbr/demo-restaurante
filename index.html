@@ -3,718 +3,661 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Marisqueira do Dendê | Moqueca fresca à beira-mar em Salvador</title>
-<meta name="description" content="Moqueca de peixe e camarão, acarajé e frutos do mar grelhados no Rio Vermelho, Salvador. Reserve pelo WhatsApp e venha ver o pôr do sol com a gente.">
-<meta property="og:title" content="Marisqueira do Dendê | Moqueca fresca à beira-mar em Salvador">
-<meta property="og:description" content="Moqueca de peixe e camarão, acarajé e frutos do mar grelhados no Rio Vermelho, Salvador.">
+<title>Velots Restaurante | Cozinha Italiana na Vila Madalena, São Paulo</title>
+<meta name="description" content="Velots Restaurante: cozinha italiana contemporânea com massa fresca feita todo dia, em uma trattoria aconchegante na Vila Madalena, São Paulo. Conheça o cardápio e o ambiente.">
+
 <meta property="og:type" content="restaurant">
+<meta property="og:title" content="Velots Restaurante | Cozinha Italiana na Vila Madalena, São Paulo">
+<meta property="og:description" content="Massa fresca feita todo dia, adega italiana e um salão que parece a cozinha de uma casa de família. Conheça o Velots.">
 <meta property="og:locale" content="pt_BR">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐚</text></svg>">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍝</text></svg>">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Restaurant",
-  "name": "Marisqueira do Dendê",
-  "servesCuisine": "Baiana, Frutos do Mar",
-  "priceRange": "R$60-R$150",
-  "telephone": "+557135558420",
-  "email": "contato@marisqueiradodende.com.br",
+  "name": "Velots Restaurante",
+  "servesCuisine": "Italiana",
+  "priceRange": "$$$",
+  "telephone": "+55-11-91234-5678",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Rua do Farol, 245",
-    "addressLocality": "Rio Vermelho, Salvador",
-    "addressRegion": "BA",
-    "postalCode": "41940-060",
+    "streetAddress": "Rua Harmonia, 456",
+    "addressLocality": "São Paulo",
+    "addressRegion": "SP",
     "addressCountry": "BR"
   },
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday"],"opens":"18:00","closes":"23:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"12:00","closes":"23:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"12:00","closes":"17:00"}
+  ],
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.8",
-    "reviewCount": "327"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-      "opens": "11:30",
-      "closes": "23:00"
-    }
-  ],
-  "sameAs": ["https://www.instagram.com/marisqueiradodende"]
+    "reviewCount": "312"
+  }
 }
 </script>
+
 <style>
   :root{
-    --ocean: #0B3D4C;
-    --ocean-light: #145C73;
-    --dende: #C4692F;
-    --dende-light: #E08A44;
-    --sand: #F3E9D8;
-    --coral: #B8433A;
-    --ink: #1B211F;
-    --white: #FFFDF9;
-    --font-display: 'Fraunces', serif;
-    --font-body: 'Karla', sans-serif;
+    --ivory:#F7F4EC;
+    --ivory-deep:#EFE9DA;
+    --forest:#2B3A2E;
+    --forest-deep:#1C271F;
+    --wine:#7A2E2E;
+    --gold:#B08D4F;
+    --ink:#232320;
+    --paper:#FFFDF8;
+    --line: rgba(43,58,46,0.18);
+    --shadow: 0 18px 40px rgba(28,39,31,0.14);
+    --radius: 4px;
   }
-  *{margin:0;padding:0;box-sizing:border-box;}
+
+  *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
-  @media (prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto;}
-    *{animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important;}
-  }
   body{
-    font-family:var(--font-body);
+    margin:0;
+    background:var(--ivory);
     color:var(--ink);
-    background:var(--white);
+    font-family:'Work Sans', sans-serif;
+    font-size:16px;
     line-height:1.6;
-    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
   }
-  img,svg{max-width:100%;display:block;}
-  a{color:inherit;text-decoration:none;}
-  ul{list-style:none;}
-  button{font-family:inherit;cursor:pointer;border:none;background:none;}
-  :focus-visible{outline:3px solid var(--dende-light); outline-offset:3px;}
-  .container{width:100%;max-width:1140px;margin:0 auto;padding:0 24px;}
+  h1,h2,h3,.display{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    letter-spacing:-0.01em;
+    color:var(--forest-deep);
+    margin:0;
+  }
+  a{color:inherit;}
+  img{max-width:100%;display:block;}
+  .container{max-width:1120px;margin:0 auto;padding:0 24px;}
   .eyebrow{
-    font-family:var(--font-body);
-    text-transform:uppercase;
-    letter-spacing:.14em;
-    font-size:.75rem;
-    font-weight:700;
-    color:var(--dende);
-  }
-  h1,h2,h3{font-family:var(--font-display);font-weight:700;color:var(--ocean);line-height:1.12;}
-  h2{font-size:clamp(1.7rem,4vw,2.5rem); margin-bottom:14px;}
-  .section-lede{max-width:620px;color:#43504E;font-size:1.05rem;margin-bottom:40px;}
-
-  /* reveal on scroll */
-  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease, transform .7s ease;}
-  .reveal.is-visible{opacity:1;transform:translateY(0);}
-
-  /* HEADER */
-  header{
-    position:fixed;top:0;left:0;right:0;z-index:100;
-    background:rgba(11,61,76,.94);
-    backdrop-filter:blur(6px);
-    transition:box-shadow .3s ease;
-  }
-  header.scrolled{box-shadow:0 4px 18px rgba(0,0,0,.18);}
-  .nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1140px;margin:0 auto;}
-  .logo{
-    font-family:var(--font-display);
-    font-size:1.35rem;
-    font-weight:700;
-    color:var(--white);
-    letter-spacing:.01em;
-  }
-  .logo em{color:var(--dende-light);font-style:normal;}
-  nav.menu{display:flex;gap:28px;}
-  nav.menu a{
-    color:var(--sand);
-    font-size:.92rem;
+    font-family:'Fraunces', serif;
+    font-style:italic;
     font-weight:500;
-    position:relative;
-    padding:6px 0;
+    color:var(--wine);
+    font-size:0.95rem;
+    letter-spacing:0.02em;
+    display:block;
+    margin-bottom:10px;
   }
-  nav.menu a:hover{color:var(--dende-light);}
+  section{padding:88px 0;}
+  @media(max-width:640px){ section{padding:64px 0;} }
+
   .btn{
-    display:inline-flex;align-items:center;gap:8px;
-    padding:12px 22px;
-    border-radius:100px;
-    font-weight:700;
-    font-size:.95rem;
-    transition:transform .18s ease, box-shadow .18s ease;
-    white-space:nowrap;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:14px 26px;
+    border-radius:var(--radius);
+    font-family:'Work Sans',sans-serif;
+    font-weight:600;
+    font-size:0.98rem;
+    text-decoration:none;
+    border:1.5px solid transparent;
+    cursor:pointer;
+    transition:transform .25s ease, box-shadow .25s ease, background .25s ease;
   }
   .btn:hover{transform:translateY(-2px);}
-  .btn-whatsapp{background:#25D366;color:#08341f;}
-  .btn-whatsapp:hover{box-shadow:0 8px 20px rgba(37,211,102,.35);}
-  .btn-outline{border:2px solid var(--sand);color:var(--sand);background:transparent;}
-  .btn-outline:hover{background:var(--sand);color:var(--ocean);}
-  .btn-dende{background:var(--dende);color:var(--white);}
-  .btn-dende:hover{box-shadow:0 8px 20px rgba(196,105,47,.4);}
-  .header-cta{display:flex;align-items:center;gap:14px;}
-  .menu-toggle{display:none;color:var(--white);}
-  .menu-toggle svg{width:26px;height:26px;}
+  .btn-primary{background:var(--forest); color:var(--ivory);}
+  .btn-primary:hover{background:var(--forest-deep); box-shadow:var(--shadow);}
+  .btn-outline{background:transparent; color:var(--forest); border-color:var(--forest);}
+  .btn-outline:hover{background:var(--forest); color:var(--ivory);}
+  .btn-wine{background:var(--wine); color:var(--ivory);}
+  .btn-wine:hover{background:#5f2222; box-shadow:var(--shadow);}
 
-  /* HERO */
+  /* header */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    background:rgba(247,244,236,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 24px;
+    max-width:1120px; margin:0 auto;
+  }
+  .logo{font-family:'Fraunces',serif; font-weight:600; font-size:1.5rem; color:var(--forest-deep); text-decoration:none;}
+  .logo em{font-style:italic; color:var(--wine); font-weight:500;}
+  .links{display:flex; gap:36px; list-style:none; margin:0; padding:0; align-items:center;}
+  .links a{
+    text-decoration:none; color:#4b4b46; font-weight:600; font-size:0.78rem;
+    letter-spacing:0.09em; text-transform:uppercase;
+    position:relative; padding-bottom:8px;
+    transition:color .25s ease;
+  }
+  .links a::after{
+    content:''; position:absolute; left:50%; bottom:0; width:4px; height:4px; border-radius:50%;
+    background:var(--gold); opacity:0; transform:translate(-50%,4px) scale(0.6);
+    transition:opacity .25s ease, transform .25s ease;
+  }
+  .links a:hover{color:var(--wine);}
+  .links a:hover::after{opacity:1; transform:translate(-50%,0) scale(1);}
+  .nav-actions{display:flex; align-items:center; gap:14px;}
+  .burger{display:none; background:none; border:none; cursor:pointer; padding:8px;}
+  .burger span{display:block; width:24px; height:2px; background:var(--forest-deep); margin:5px 0; transition:.3s;}
+
+  @media(max-width:860px){
+    .links{
+      position:fixed; top:64px; left:0; right:0;
+      background:var(--paper);
+      flex-direction:column; gap:0;
+      max-height:0; overflow:hidden;
+      border-bottom:1px solid var(--line);
+      transition:max-height .35s ease;
+    }
+    .links.open{max-height:400px;}
+    .links a{padding:16px 24px; width:100%; border-top:1px solid var(--line); font-size:0.85rem; display:block;}
+    .links a::after{display:none;}
+    .burger{display:block;}
+    .nav-actions .btn span.long{display:none;}
+  }
+
+  /* hero */
   .hero{
+    padding-top:150px; padding-bottom:90px;
+    background:linear-gradient(180deg, var(--ivory) 0%, var(--ivory-deep) 100%);
     position:relative;
-    background:linear-gradient(160deg, var(--ocean) 0%, var(--ocean-light) 100%);
-    padding:150px 0 90px;
     overflow:hidden;
   }
-  .hero::before{
-    content:"";
-    position:absolute;inset:0;
-    background-image:radial-gradient(circle at 20% 30%, rgba(224,138,68,.14) 0, transparent 45%),
-                      radial-gradient(circle at 85% 70%, rgba(224,138,68,.10) 0, transparent 40%);
-    pointer-events:none;
-  }
   .hero-grid{
-    display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;position:relative;
+    display:grid; grid-template-columns:1.1fr 0.9fr; gap:56px; align-items:center;
   }
-  .hero h1{
-    color:var(--white);
-    font-size:clamp(2.1rem,5vw,3.4rem);
-    margin-bottom:20px;
+  @media(max-width:900px){ .hero-grid{grid-template-columns:1fr;} }
+  .hero h1{font-size:clamp(2.2rem, 5vw, 3.4rem); line-height:1.08;}
+  .hero h1 em{font-style:italic; color:var(--wine); font-weight:500;}
+  .hero p.lead{font-size:1.15rem; color:#4b4b46; max-width:480px; margin-top:20px;}
+  .hero-actions{display:flex; gap:16px; margin-top:34px; flex-wrap:wrap;}
+  .hero-photo{
+    aspect-ratio:4/5; border-radius:8px; overflow:hidden; position:relative;
+    background:repeating-linear-gradient(135deg, #e4ddc9, #e4ddc9 12px, #ddd5bd 12px, #ddd5bd 24px);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:var(--shadow);
   }
-  .hero h1 em{color:var(--dende-light);font-style:italic;}
-  .hero p.sub{
-    color:var(--sand);
-    font-size:1.1rem;
-    max-width:520px;
-    margin-bottom:32px;
+  .hero-photo span{
+    font-family:'Work Sans'; font-size:0.85rem; color:var(--forest-deep); background:rgba(247,244,236,0.85);
+    padding:8px 14px; border-radius:20px; text-align:center; max-width:70%;
   }
-  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;}
-  .hero-visual{
+
+  /* credibility bar */
+  .credibility{
+    background:var(--paper);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
     position:relative;
-    aspect-ratio:4/5;
-    border-radius:26px;
-    background:
-      repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 2px, transparent 2px 26px),
-      linear-gradient(200deg, #E08A44 0%, #B8433A 100%);
-    display:flex;align-items:center;justify-content:center;
+  }
+  .credibility::before{
+    content:'';
+    position:absolute; top:0; left:0; right:0; height:3px;
+    background:repeating-linear-gradient(90deg, var(--gold) 0 8px, transparent 8px 16px);
+    opacity:0.6;
+  }
+  .cred-row{
+    display:flex; justify-content:center; align-items:stretch; flex-wrap:wrap; gap:0;
     text-align:center;
-    color:rgba(255,255,255,.85);
-    font-size:.9rem;
-    padding:24px;
-    border:1px solid rgba(255,255,255,.18);
   }
-  .wave-divider{display:block;width:100%;line-height:0;}
-  .wave-divider svg{width:100%;height:70px;display:block;}
+  .cred-item{
+    display:flex; flex-direction:column; align-items:center; gap:8px;
+    padding:8px 48px; position:relative;
+  }
+  .cred-item + .cred-item::before{
+    content:''; position:absolute; left:0; top:10%; bottom:10%; width:1px;
+    background:var(--line);
+  }
+  @media(max-width:640px){
+    .cred-item{padding:8px 20px;}
+  }
+  .cred-icon{width:22px; height:22px; color:var(--wine);}
+  .cred-item strong{font-family:'Fraunces',serif; font-size:1.7rem; font-weight:600; color:var(--forest-deep);}
+  .cred-item span{font-size:0.78rem; color:#6b6b64; letter-spacing:0.06em; text-transform:uppercase;}
+  .stars{color:var(--gold); letter-spacing:2px;}
 
-  /* CREDIBILITY BAR */
-  .cred{
-    background:var(--sand);
-    padding:34px 0;
-    position:relative;
+  /* menu */
+  .menu-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:44px;
   }
-  .cred::before{
-    content:"";
-    position:absolute;inset:0;
-    background-image:
-      linear-gradient(45deg, rgba(196,105,47,.05) 25%, transparent 25%, transparent 75%, rgba(196,105,47,.05) 75%),
-      linear-gradient(45deg, rgba(196,105,47,.05) 25%, transparent 25%, transparent 75%, rgba(196,105,47,.05) 75%);
-    background-size:34px 34px;
-    background-position:0 0, 17px 17px;
-    opacity:.6;
+  @media(max-width:900px){ .menu-grid{grid-template-columns:repeat(2,1fr);} }
+  @media(max-width:600px){ .menu-grid{grid-template-columns:1fr;} }
+  .dish-card{
+    background:var(--paper); border:1px solid var(--line); border-radius:6px;
+    padding:28px; transition:transform .3s ease, box-shadow .3s ease;
   }
-  .cred-grid{
-    position:relative;
-    display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center;
-  }
-  .cred-item .num{
-    font-family:var(--font-display);font-weight:900;font-size:2.2rem;color:var(--ocean);
-  }
-  .cred-item .label{font-size:.85rem;color:#5A5147;font-weight:600;}
-  .stars{color:var(--dende);letter-spacing:2px;}
+  .dish-card:hover{transform:translateY(-4px); box-shadow:var(--shadow);}
+  .dish-icon{width:38px; height:38px; color:var(--wine); margin-bottom:16px;}
+  .dish-card h3{font-size:1.15rem; margin-bottom:8px;}
+  .dish-card p{margin:0; color:#555; font-size:0.95rem;}
+  .menu-note{margin-top:28px; font-size:0.9rem; color:#6b6b64; font-style:italic;}
 
-  /* SERVICES */
-  .services{padding:90px 0 70px;}
-  .cards-grid{
-    display:grid;grid-template-columns:repeat(3,1fr);gap:26px;
-  }
-  .card{
-    background:var(--white);
-    border:1px solid #EAE1D2;
-    border-radius:18px;
-    padding:30px 26px;
-    transition:transform .25s ease, box-shadow .25s ease;
-  }
-  .card:hover{transform:translateY(-6px);box-shadow:0 16px 32px rgba(11,61,76,.1);}
-  .card .icon{
-    width:46px;height:46px;color:var(--dende);margin-bottom:16px;
-  }
-  .card h3{font-size:1.2rem;margin-bottom:8px;}
-  .card p{color:#4B564F;font-size:.95rem;}
+  /* divider signature */
+  .branch-divider{display:flex; justify-content:center; padding:8px 0 0;}
+  .branch-divider svg{width:180px; height:auto; color:var(--gold);}
 
-  /* WHY CHOOSE */
-  .why{
-    background:var(--ocean);
-    padding:90px 0;
-    color:var(--sand);
-    position:relative;
+  /* why choose */
+  .why-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:32px; margin-top:44px;
   }
-  .why h2{color:var(--white);}
-  .why .section-lede{color:#C9D8D3;}
-  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:20px;}
-  .why-item{
-    background:rgba(255,253,249,.05);
-    border:1px solid rgba(255,253,249,.14);
-    border-radius:18px;
-    padding:28px;
-  }
-  .why-item .mark{
-    font-family:var(--font-display);
-    font-size:.9rem;
-    color:var(--dende-light);
-    font-weight:700;
-    margin-bottom:10px;
-    display:block;
-  }
-  .why-item p{font-size:.98rem;color:#E4EBE8;}
+  @media(max-width:900px){ .why-grid{grid-template-columns:1fr;} }
+  .why-card{padding-right:12px;}
+  .why-num{font-family:'Fraunces',serif; font-style:italic; color:var(--gold); font-size:1rem; margin-bottom:10px; display:block;}
+  .why-card h3{font-size:1.2rem; margin-bottom:10px;}
+  .why-card p{color:#4b4b46; margin:0;}
 
-  /* TESTIMONIALS */
-  .testimonials{padding:90px 0;}
-  .test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
+  /* testimonials */
+  .test-wrap{background:var(--ivory-deep);}
+  .test-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:44px;}
+  @media(max-width:900px){ .test-grid{grid-template-columns:1fr;} }
   .test-card{
-    background:var(--sand);
-    border-radius:18px;
-    padding:28px;
-    position:relative;
+    background:var(--paper); border-radius:6px; padding:26px; border:1px solid var(--line);
   }
-  .test-card svg.quote{width:30px;height:30px;color:var(--dende-light);margin-bottom:12px;}
-  .test-card p.quote-text{font-style:italic;color:var(--ink);margin-bottom:16px;}
-  .test-author{display:flex;align-items:center;gap:10px;}
-  .avatar{
-    width:38px;height:38px;border-radius:50%;
-    background:linear-gradient(160deg,var(--dende),var(--ocean));
-    display:flex;align-items:center;justify-content:center;
-    color:var(--white);font-weight:700;font-family:var(--font-display);
-  }
-  .test-author .name{font-weight:700;font-size:.92rem;}
-  .test-author .stars-small{font-size:.78rem;color:var(--dende);}
+  .test-card .stars{color:var(--gold); font-size:0.9rem; margin-bottom:12px;}
+  .test-card p{font-style:italic; color:#3d3d38; margin:0 0 16px;}
+  .test-card .who{font-weight:600; font-size:0.9rem; color:var(--forest-deep);}
 
-  /* GALLERY */
-  .gallery{padding:90px 0;background:var(--sand);}
+  /* gallery */
   .gallery-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    grid-auto-rows:170px;
-    gap:14px;
+    display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:44px;
   }
-  .gallery-grid .ph{
-    border-radius:14px;
-    background:repeating-linear-gradient(135deg, #E3D7BF 0 14px, #ECE2CC 14px 28px);
-    border:1px dashed #B7A582;
-    display:flex;align-items:center;justify-content:center;
-    color:#8A7B5C;font-size:.82rem;text-align:center;padding:10px;font-weight:600;
+  @media(max-width:750px){ .gallery-grid{grid-template-columns:repeat(2,1fr);} }
+  .gallery-item{
+    aspect-ratio:1/1; border-radius:6px;
+    background:repeating-linear-gradient(45deg, #e4ddc9, #e4ddc9 10px, #ddd5bd 10px, #ddd5bd 20px);
+    display:flex; align-items:center; justify-content:center; text-align:center; padding:16px;
   }
-  .gallery-grid .ph.tall{grid-row:span 2;}
+  .gallery-item span{font-size:0.8rem; color:var(--forest-deep); background:rgba(247,244,236,0.85); padding:6px 10px; border-radius:16px;}
 
-  /* FAQ */
-  .faq{padding:90px 0;max-width:780px;margin:0 auto;}
-  .faq-item{border-bottom:1px solid #E4D9C4;}
+  /* faq */
+  .faq-item{border-bottom:1px solid var(--line); padding:22px 0;}
   .faq-q{
-    width:100%;display:flex;justify-content:space-between;align-items:center;
-    padding:20px 0;font-family:var(--font-display);font-weight:700;font-size:1.05rem;color:var(--ocean);
-    text-align:left;
+    display:flex; justify-content:space-between; align-items:center; cursor:pointer;
+    font-family:'Fraunces',serif; font-size:1.1rem; font-weight:500; color:var(--forest-deep);
   }
-  .faq-q svg{width:20px;height:20px;flex-shrink:0;transition:transform .25s ease;color:var(--dende);}
-  .faq-item.open .faq-q svg{transform:rotate(45deg);}
-  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
-  .faq-a p{padding-bottom:20px;color:#4B564F;font-size:.96rem;max-width:640px;}
+  .faq-q .plus{font-size:1.4rem; color:var(--wine); transition:transform .3s ease; font-family:'Work Sans';}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .35s ease;}
+  .faq-a p{margin:14px 0 0; color:#4b4b46;}
+  .faq-item.open .faq-a{max-height:200px;}
 
-  /* CONTACT */
-  .contact{padding:90px 0;background:var(--white);}
-  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;}
-  .contact-list li{display:flex;gap:14px;margin-bottom:20px;align-items:flex-start;}
-  .contact-list svg{width:22px;height:22px;color:var(--dende);flex-shrink:0;margin-top:2px;}
-  .contact-list .label{font-weight:700;color:var(--ocean);display:block;margin-bottom:2px;}
-  .hours-table{width:100%;border-collapse:collapse;margin-top:6px;font-size:.92rem;}
-  .hours-table td{padding:4px 0;color:#4B564F;}
-  .hours-table td:last-child{text-align:right;font-weight:600;color:var(--ink);}
-  .map-frame{border-radius:18px;overflow:hidden;border:1px solid #EAE1D2;aspect-ratio:4/3;}
-  .map-frame iframe{width:100%;height:100%;border:0;}
+  /* contact */
+  .contact-wrap{background:var(--forest); color:var(--ivory);}
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-top:44px;}
+  @media(max-width:860px){ .contact-grid{grid-template-columns:1fr;} }
+  .contact-list{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:20px;}
+  .contact-list li{display:flex; gap:14px; align-items:flex-start;}
+  .contact-list svg{width:22px; height:22px; flex-shrink:0; margin-top:2px; color:var(--gold);}
+  .contact-list a{text-decoration:none; color:var(--ivory);}
+  .contact-list .label{opacity:0.7; font-size:0.85rem; display:block; margin-bottom:2px;}
+  .map-frame{border-radius:6px; overflow:hidden; border:1px solid rgba(247,244,236,0.2); min-height:280px;}
+  .map-frame iframe{width:100%; height:100%; min-height:280px; border:0;}
 
-  /* FINAL CTA */
+  /* final cta */
   .final-cta{
-    background:linear-gradient(135deg, var(--dende) 0%, var(--coral) 100%);
-    padding:70px 0;text-align:center;color:var(--white);
+    background:var(--wine); color:var(--ivory); text-align:center;
   }
-  .final-cta h2{color:var(--white);margin-bottom:10px;}
-  .final-cta p{color:#FBEADD;margin-bottom:28px;font-size:1.05rem;}
-  .final-cta .btn-whatsapp{background:#0B3D4C;color:var(--sand);}
-  .final-cta .btn-whatsapp:hover{box-shadow:0 8px 24px rgba(0,0,0,.3);}
+  .final-cta h2{color:var(--ivory); font-size:clamp(1.8rem,4vw,2.6rem);}
+  .final-cta p{max-width:520px; margin:16px auto 32px; opacity:0.9;}
+  .final-cta .btn-primary{background:var(--ivory); color:var(--wine);}
+  .final-cta .btn-primary:hover{background:var(--gold); color:var(--forest-deep);}
 
-  /* FOOTER */
-  footer{background:var(--ink);color:#C7C2B8;padding:50px 0 24px;}
-  .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px;margin-bottom:30px;}
-  footer h4{color:var(--white);font-family:var(--font-display);font-size:1.05rem;margin-bottom:14px;}
-  footer p, footer li{font-size:.9rem;margin-bottom:8px;}
-  footer a:hover{color:var(--dende-light);}
-  .footer-bottom{border-top:1px solid #33372F;padding-top:18px;font-size:.82rem;text-align:center;color:#8A8578;}
-  .social-row{display:flex;gap:12px;margin-top:10px;}
-  .social-row a{
-    width:36px;height:36px;border-radius:50%;background:#2A2E27;
-    display:flex;align-items:center;justify-content:center;
-  }
-  .social-row svg{width:17px;height:17px;color:var(--sand);}
+  footer{background:var(--forest-deep); color:rgba(247,244,236,0.75); padding:48px 0 28px; font-size:0.9rem;}
+  .footer-grid{display:flex; justify-content:space-between; flex-wrap:wrap; gap:24px;}
+  .footer-brand{font-family:'Fraunces',serif; color:var(--ivory); font-size:1.3rem; margin-bottom:8px;}
+  .footer-social{display:flex; gap:14px; margin-top:10px;}
+  .footer-social a svg{width:20px; height:20px; color:rgba(247,244,236,0.75); transition:color .25s;}
+  .footer-social a:hover svg{color:var(--gold);}
+  .footer-bottom{border-top:1px solid rgba(247,244,236,0.15); margin-top:32px; padding-top:20px; text-align:center; font-size:0.8rem;}
 
-  /* RESPONSIVE */
-  @media (max-width:900px){
-    .cards-grid{grid-template-columns:repeat(2,1fr);}
-    .why-grid{grid-template-columns:repeat(2,1fr);}
-    .test-grid{grid-template-columns:1fr 1fr;}
-    .hero-grid{grid-template-columns:1fr;}
-    .hero-visual{max-width:340px;margin:0 auto;order:-1;}
-    .contact-grid{grid-template-columns:1fr;}
-    .footer-grid{grid-template-columns:1fr 1fr;}
+  /* whatsapp floating */
+  .wa-float{
+    position:fixed; bottom:22px; right:22px; z-index:90;
+    background:#2B3A2E; color:#fff; width:56px; height:56px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center; box-shadow:var(--shadow);
+    text-decoration:none;
   }
-  @media (max-width:640px){
-    nav.menu{
-      position:fixed;top:64px;left:0;right:0;bottom:0;
-      background:var(--ocean);
-      flex-direction:column;
-      padding:30px 24px;
-      gap:8px;
-      transform:translateX(100%);
-      transition:transform .3s ease;
-    }
-    nav.menu.open{transform:translateX(0);}
-    nav.menu a{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:1.05rem;}
-    .menu-toggle{display:block;}
-    .header-cta .btn-whatsapp span.long{display:none;}
-    .cards-grid{grid-template-columns:1fr;}
-    .why-grid{grid-template-columns:1fr;}
-    .test-grid{grid-template-columns:1fr;}
-    .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px;}
-    .footer-grid{grid-template-columns:1fr;}
-    .cred-grid{grid-template-columns:1fr;gap:22px;}
+  .wa-float svg{width:26px; height:26px;}
+
+  /* reveal animation */
+  .reveal{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1; transform:none; transition:none;}
+    html{scroll-behavior:auto;}
   }
 </style>
 </head>
 <body>
 
-<header id="site-header">
+<header>
   <div class="nav-wrap">
-    <a href="#topo" class="logo">Marisqueira <em>do Dendê</em></a>
-    <nav class="menu" id="menu">
-      <a href="#cardapio">Cardápio</a>
-      <a href="#diferenciais">Diferenciais</a>
-      <a href="#depoimentos">Depoimentos</a>
-      <a href="#galeria">Galeria</a>
-      <a href="#perguntas">Perguntas</a>
-      <a href="#contato">Contato</a>
-    </nav>
-    <div class="header-cta">
-      <a class="btn btn-whatsapp" href="https://wa.me/5571998765432?text=Oi!%20Quero%20reservar%20uma%20mesa%20na%20Marisqueira%20do%20Dend%C3%AA" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.33c0-4.53 3.7-8.22 8.24-8.22 4.53 0 8.22 3.7 8.22 8.23 0 4.53-3.69 8.18-8.22 8.18Zm4.51-6.16c-.25-.12-1.46-.72-1.68-.8-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.96-.14.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.36-.77-1.85-.2-.5-.41-.42-.56-.43-.14 0-.31 0-.47 0-.17 0-.44.06-.66.31-.23.24-.87.85-.87 2.08 0 1.22.89 2.4 1.02 2.57.12.16 1.75 2.67 4.24 3.75.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.17-.47-.29Z"/></svg>
+    <a href="#inicio" class="logo">V<em>elots</em></a>
+    <ul class="links" id="navLinks">
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#cardapio">Cardápio</a></li>
+      <li><a href="#ambiente">Ambiente</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="https://wa.me/5511912345678?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Velots%20e%20queria%20saber%20mais%20sobre%20o%20card%C3%A1pio%20e%20o%20ambiente." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.15 8.15 0 0 1-1.26-4.36c0-4.52 3.68-8.2 8.25-8.2 2.2 0 4.27.86 5.83 2.42a8.16 8.16 0 0 1 2.41 5.79c0 4.52-3.68 8.21-8.24 8.21zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.45-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.06 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.75.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
         <span class="long">WhatsApp</span>
       </a>
-      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-      </button>
     </div>
+    <button class="burger" id="burgerBtn" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
 
-<section class="hero" id="topo">
+<!-- HERO -->
+<section class="hero" id="inicio">
   <div class="container hero-grid">
-    <div>
-      <span class="eyebrow" style="color:var(--dende-light)">RIO VERMELHO, SALVADOR</span>
-      <h1 style="margin-top:10px;">Moqueca de peixe fresca, servida <em>de olho no mar</em></h1>
-      <p class="sub">Peixe e camarão comprados de manhã, dendê na medida certa e mesa com vista para o pôr do sol. É a moqueca que a Bahia inteira vem provar no Rio Vermelho.</p>
+    <div class="reveal">
+      <span class="eyebrow">Trattoria na Vila Madalena</span>
+      <h1>Massa fresca, feita todo dia, do jeito que a <em>nonna</em> faria</h1>
+      <p class="lead">O Velots é uma cozinha italiana contemporânea em São Paulo, com massas artesanais, adega própria e um salão que lembra a casa de uma família italiana. Venha conhecer o cardápio e o ambiente.</p>
       <div class="hero-actions">
-        <a class="btn btn-whatsapp" href="https://wa.me/5571998765432?text=Oi!%20Quero%20reservar%20uma%20mesa%20na%20Marisqueira%20do%20Dend%C3%AA" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.33c0-4.53 3.7-8.22 8.24-8.22 4.53 0 8.22 3.7 8.22 8.23 0 4.53-3.69 8.18-8.22 8.18Zm4.51-6.16c-.25-.12-1.46-.72-1.68-.8-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.96-.14.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.36-.77-1.85-.2-.5-.41-.42-.56-.43-.14 0-.31 0-.47 0-.17 0-.44.06-.66.31-.23.24-.87.85-.87 2.08 0 1.22.89 2.4 1.02 2.57.12.16 1.75 2.67 4.24 3.75.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.17-.47-.29Z"/></svg>
-          Reservar mesa
-        </a>
-        <a class="btn btn-outline" href="tel:+557135558420">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
-          (71) 3555-8420
-        </a>
+        <a href="#cardapio" class="btn btn-primary">Ver cardápio</a>
+        <a href="#ambiente" class="btn btn-outline">Conhecer o ambiente</a>
       </div>
     </div>
-    <div class="hero-visual reveal">
-      [FOTO: moqueca de peixe fumegando na panela de barro, mesa com vista para o mar ao pôr do sol]
-    </div>
-  </div>
-  <div class="wave-divider" aria-hidden="true">
-    <svg viewBox="0 0 1200 70" preserveAspectRatio="none"><path d="M0,40 C 200,80 400,0 600,30 C 800,60 1000,10 1200,35 L1200,70 L0,70 Z" fill="#F3E9D8"/></svg>
-  </div>
-</section>
-
-<section class="cred">
-  <div class="container cred-grid">
-    <div class="cred-item reveal">
-      <div class="num">4,8 <span class="stars">★★★★★</span></div>
-      <div class="label">nota média no Google</div>
-    </div>
-    <div class="cred-item reveal">
-      <div class="num">327+</div>
-      <div class="label">avaliações de clientes</div>
-    </div>
-    <div class="cred-item reveal">
-      <div class="num">12 anos</div>
-      <div class="label">servindo o Rio Vermelho</div>
+    <div class="reveal hero-photo">
+      <span>Foto do salão principal do Velots, mesa posta e luz quente do fim de tarde</span>
     </div>
   </div>
 </section>
 
-<section class="services" id="cardapio">
+<!-- CREDIBILITY -->
+<section class="credibility" style="padding:40px 0 36px;">
+  <div class="container cred-row">
+    <div class="cred-item">
+      <svg class="cred-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.6 6.8L12 16.9 5.8 20.3l1.6-6.8L2.2 8.9l6.9-.6z"/></svg>
+      <strong class="stars">4,8</strong>
+      <span>Avaliação no Google</span>
+    </div>
+    <div class="cred-item">
+      <svg class="cred-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <strong>312</strong>
+      <span>Avaliações de clientes</span>
+    </div>
+    <div class="cred-item">
+      <svg class="cred-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+      <strong>Desde 2016</strong>
+      <span>Na Vila Madalena</span>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="cardapio">
   <div class="container">
-    <span class="eyebrow reveal">CARDÁPIO</span>
-    <h2 class="reveal">O que sai mais da nossa cozinha</h2>
-    <p class="section-lede reveal">Peixe e camarão do dia, dendê de produtor parceiro e receitas que não mudam há doze anos porque já estão certas.</p>
-    <div class="cards-grid">
-      <div class="card reveal">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12c2-4 6-6 9-6s7 2 9 6c-2 4-6 6-9 6s-7-2-9-6Z"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/></svg>
-        <h3>Moqueca de peixe</h3>
-        <p>Robalo ou badejo do dia, cozido devagar na panela de barro com dendê, leite de coco e coentro.</p>
+    <div class="reveal">
+      <span class="eyebrow">O que sai da cozinha</span>
+      <h2 style="font-size:2rem;">Os pratos que os clientes mais pedem de novo</h2>
+    </div>
+    <div class="menu-grid">
+      <div class="dish-card reveal">
+        <svg class="dish-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 14c3-1 5-3 5-6a3 3 0 0 1 6 0c0 3 2 5 5 6M4 14c1 3 4 6 8 6s7-3 8-6M4 14h16"/></svg>
+        <h3>Tagliatelle ao vôngole</h3>
+        <p>Massa fresca feita na casa, vôngoles, vinho branco e um fio de azeite no final.</p>
       </div>
-      <div class="card reveal">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2C9 6 6 9 6 13a6 6 0 0 0 12 0c0-4-3-7-6-11Z"/></svg>
-        <h3>Moqueca de camarão</h3>
-        <p>Camarão graúdo, pimentão e dendê na dose certa. A mais pedida pelos clientes de longa data.</p>
+      <div class="dish-card reveal">
+        <svg class="dish-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16" stroke-opacity="0.4"/></svg>
+        <h3>Risotto de funghi</h3>
+        <p>Arbóreo cremoso com mix de cogumelos frescos e finalizado com parmesão curado.</p>
       </div>
-      <div class="card reveal">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M8 14c1.5 1.4 6.5 1.4 8 0"/></svg>
-        <h3>Acarajé da casa</h3>
-        <p>Feijão-fradinho moído na hora, frito no dendê, recheado com vatapá, caruru e camarão seco.</p>
+      <div class="dish-card reveal">
+        <svg class="dish-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18M6 8c0 3 2 5 6 5s6-2 6-5"/></svg>
+        <h3>Vitello tonnato</h3>
+        <p>Vitela fatiada fina, molho cremoso de atum e alcaparras, servida bem gelada.</p>
       </div>
-      <div class="card reveal">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 10h16M6 10v9a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-9M9 6h6l1 4H8l1-4Z"/></svg>
-        <h3>Frutos do mar grelhados</h3>
-        <p>Peixe, lula e camarão na brasa, com azeite de dendê e limão. Serve bem duas pessoas.</p>
+      <div class="dish-card reveal">
+        <svg class="dish-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="7"/><path d="M12 8v8M8 12h8" stroke-opacity="0.3"/></svg>
+        <h3>Burrata com tomates confitados</h3>
+        <p>Burrata cremosa, tomates confitados na casa e manjericão colhido na hora.</p>
       </div>
-      <div class="card reveal">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h12l-1 6a5 5 0 0 1-10 0L6 3Z"/><path d="M11 15v6M8 21h6"/></svg>
-        <h3>Drinks autorais</h3>
-        <p>Caipirinhas de fruta da estação e a Dendê Sour, feita com cachaça, dendê e maracujá.</p>
+      <div class="dish-card reveal">
+        <svg class="dish-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="8" width="14" height="10" rx="1"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg>
+        <h3>Ossobuco à milanesa</h3>
+        <p>Cozido lentamente por horas, servido com risoto de açafrão e gremolata.</p>
       </div>
-      <div class="card reveal">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>
-        <h3>Buffet de camarão</h3>
-        <p>Sábados e domingos ao meio-dia. Camarão à vontade em três preparos, por preço fechado.</p>
+      <div class="dish-card reveal">
+        <svg class="dish-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M9 9h6M9 13h6"/></svg>
+        <h3>Tiramisù della nonna</h3>
+        <p>Receita de família, camadas de café coado na hora e mascarpone batido na casa.</p>
       </div>
     </div>
+    <p class="menu-note">Cardápio sujeito a variação sazonal, conforme a disponibilidade de ingredientes frescos.</p>
   </div>
 </section>
 
-<section class="why" id="diferenciais">
+<div class="branch-divider">
+  <svg viewBox="0 0 200 40" fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M10 20 Q100 0 190 20"/>
+    <path d="M40 20 Q45 10 50 20 Q45 28 40 20Z" fill="currentColor" stroke="none"/>
+    <path d="M80 15 Q85 5 90 15 Q85 23 80 15Z" fill="currentColor" stroke="none"/>
+    <path d="M120 15 Q125 5 130 15 Q125 23 120 15Z" fill="currentColor" stroke="none"/>
+    <path d="M160 20 Q165 10 170 20 Q165 28 160 20Z" fill="currentColor" stroke="none"/>
+  </svg>
+</div>
+
+<!-- WHY CHOOSE -->
+<section id="porque">
   <div class="container">
-    <span class="eyebrow" style="color:var(--dende-light)">POR QUE VIR AQUI</span>
-    <h2 class="reveal">O que os clientes mais repetem nas avaliações</h2>
-    <p class="section-lede reveal">Não escrevemos isso sozinhos. É o que aparece de novo em quase toda avaliação no Google.</p>
+    <div class="reveal">
+      <span class="eyebrow">Por que as pessoas voltam</span>
+      <h2 style="font-size:2rem;">O que faz do Velots um lugar diferente</h2>
+    </div>
     <div class="why-grid">
-      <div class="why-item reveal">
-        <span class="mark">Moqueca no ponto</span>
-        <p>Cliente após cliente comenta que o peixe chega inteiro e no ponto certo, sem desmanchar e sem passar do dendê.</p>
+      <div class="why-card reveal">
+        <span class="why-num">Massa fresca</span>
+        <h3>Feita na casa, todos os dias</h3>
+        <p>Nada de massa industrializada: cada tagliatelle e cada ravioli é feito na cozinha do Velots antes do serviço.</p>
       </div>
-      <div class="why-item reveal">
-        <span class="mark">Rápido mesmo lotado</span>
-        <p>Mesmo em dia cheio de fim de semana, o tempo de espera pela comida é citado como curto para o tamanho da porção.</p>
+      <div class="why-card reveal">
+        <span class="why-num">Adega própria</span>
+        <h3>Rótulos italianos selecionados</h3>
+        <p>Uma carta enxuta e bem escolhida, com vinhos que conversam com cada prato do cardápio.</p>
       </div>
-      <div class="why-item reveal">
-        <span class="mark">Vista para o mar</span>
-        <p>As mesas de fora, de frente para o Rio Vermelho, aparecem em quase toda foto de avaliação por causa do pôr do sol.</p>
+      <div class="why-card reveal">
+        <span class="why-num">Ambiente</span>
+        <h3>Clima de casa de família</h3>
+        <p>Pé-direito alto, luz quente e mesas próximas o bastante para lembrar um jantar em família.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="testimonials" id="depoimentos">
+<!-- TESTIMONIALS -->
+<section class="test-wrap" id="depoimentos">
   <div class="container">
-    <span class="eyebrow reveal">DEPOIMENTOS</span>
-    <h2 class="reveal">Quem já sentou na nossa mesa</h2>
+    <div class="reveal">
+      <span class="eyebrow">Quem já esteve na mesa</span>
+      <h2 style="font-size:2rem;">Depoimentos de clientes</h2>
+    </div>
     <div class="test-grid">
       <div class="test-card reveal">
-        <svg class="quote" viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h4v6H8l-1 4H4l1-6V7Zm9 0h4v6h-3l-1 4h-3l1-6V7Z"/></svg>
-        <p class="quote-text">A moqueca de camarão chegou fervendo, com o peixe inteiro. Melhor mesa de fora, de frente pro mar.</p>
-        <div class="test-author">
-          <div class="avatar">C</div>
-          <div><div class="name">Cláudia M.</div><div class="stars-small">★★★★★</div></div>
-        </div>
+        <div class="stars">★★★★★</div>
+        <p>"O tagliatelle ao vôngole é surpreendente, e o atendimento parece de casa de família."</p>
+        <div class="who">Marina S.</div>
       </div>
       <div class="test-card reveal">
-        <svg class="quote" viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h4v6H8l-1 4H4l1-6V7Zm9 0h4v6h-3l-1 4h-3l1-6V7Z"/></svg>
-        <p class="quote-text">Fomos em oito pessoas num sábado lotado e a comida saiu rápido, quente e no ponto certo. Voltamos sempre.</p>
-        <div class="test-author">
-          <div class="avatar">R</div>
-          <div><div class="name">Rodrigo S.</div><div class="stars-small">★★★★★</div></div>
-        </div>
+        <div class="stars">★★★★★</div>
+        <p>"Ambiente aconchegante, ótima seleção de vinhos e o tiramisù vale a sobremesa sozinho."</p>
+        <div class="who">Rafael Andrade</div>
       </div>
       <div class="test-card reveal">
-        <svg class="quote" viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h4v6H8l-1 4H4l1-6V7Zm9 0h4v6h-3l-1 4h-3l1-6V7Z"/></svg>
-        <p class="quote-text">O acarajé é dos melhores que já comi em Salvador. Vatapá bem temperado, sem exagerar no dendê.</p>
-        <div class="test-author">
-          <div class="avatar">P</div>
-          <div><div class="name">Patrícia A.</div><div class="stars-small">★★★★★</div></div>
-        </div>
+        <div class="stars">★★★★☆</div>
+        <p>"Fomos num sábado cheio e mesmo assim o atendimento foi atencioso do início ao fim."</p>
+        <div class="who">Bianca T.</div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="gallery" id="galeria">
+<!-- GALLERY -->
+<section id="ambiente">
   <div class="container">
-    <span class="eyebrow reveal">GALERIA</span>
-    <h2 class="reveal">Um gostinho de como é vir aqui</h2>
+    <div class="reveal">
+      <span class="eyebrow">O salão e a cozinha</span>
+      <h2 style="font-size:2rem;">Um pouco do ambiente do Velots</h2>
+    </div>
     <div class="gallery-grid">
-      <div class="ph tall reveal">[FOTO: fachada da marisqueira com vista para o mar]</div>
-      <div class="ph reveal">[FOTO: moqueca de peixe na panela de barro]</div>
-      <div class="ph reveal">[FOTO: acarajé recheado, close-up]</div>
-      <div class="ph reveal">[FOTO: mesas externas ao entardecer]</div>
-      <div class="ph tall reveal">[FOTO: drink autoral Dendê Sour]</div>
-      <div class="ph reveal">[FOTO: salão interno decorado]</div>
+      <div class="gallery-item reveal"><span>Foto do salão principal</span></div>
+      <div class="gallery-item reveal"><span>Foto da cozinha aberta</span></div>
+      <div class="gallery-item reveal"><span>Foto do prato Tagliatelle ao vôngole</span></div>
+      <div class="gallery-item reveal"><span>Foto da adega e carta de vinhos</span></div>
+      <div class="gallery-item reveal"><span>Foto da mesa externa</span></div>
+      <div class="gallery-item reveal"><span>Foto do Tiramisù della nonna</span></div>
     </div>
   </div>
 </section>
 
-<section class="faq" id="perguntas">
-  <span class="eyebrow reveal">PERGUNTAS FREQUENTES</span>
-  <h2 class="reveal">Perguntas que sempre chegam antes da visita</h2>
-  <div id="faq-list">
-    <div class="faq-item">
-      <button class="faq-q"><span>Precisa reservar mesa?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
-      <div class="faq-a"><p>Nos fins de semana e feriados, sim, recomendamos reservar pelo WhatsApp com pelo menos um dia de antecedência. Em dias de semana, geralmente há mesa disponível na hora.</p></div>
+<!-- FAQ -->
+<section id="faq" style="background:var(--ivory-deep);">
+  <div class="container" style="max-width:760px;">
+    <div class="reveal">
+      <span class="eyebrow">Antes de vir</span>
+      <h2 style="font-size:2rem;">Perguntas frequentes</h2>
     </div>
-    <div class="faq-item">
-      <button class="faq-q"><span>Tem opção para quem não come frutos do mar?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
-      <div class="faq-a"><p>Temos pratos de frango na moqueca de dendê e opções vegetarianas com quiabo, banana da terra e legumes ao molho de coco. [CONFIRMAR COM O CLIENTE: cardápio vegetariano completo]</p></div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q"><span>Quais formas de pagamento vocês aceitam?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
-      <div class="faq-a"><p>Cartão de débito, crédito, Pix e dinheiro. [CONFIRMAR COM O CLIENTE: bandeiras de cartão aceitas]</p></div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q"><span>Tem estacionamento perto?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
-      <div class="faq-a"><p>Há vagas na rua e um estacionamento conveniado a poucos metros da entrada. [CONFIRMAR COM O CLIENTE: nome e valor do estacionamento conveniado]</p></div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q"><span>Vocês entregam em casa?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
-      <div class="faq-a"><p>Sim, fazemos entrega para o Rio Vermelho e bairros próximos pelo WhatsApp. [CONFIRMAR COM O CLIENTE: raio de entrega e taxa]</p></div>
+    <div style="margin-top:36px;">
+      <div class="faq-item reveal">
+        <div class="faq-q"><span>O Velots aceita reservas?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p>Sim, reservas podem ser feitas pelo WhatsApp, especialmente recomendadas para sextas e sábados.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q"><span>Tem delivery ou é só no salão?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p>O Velots trabalha apenas com atendimento no salão, para preservar o ponto dos pratos recém-feitos.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q"><span>Posso levar meu pet?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p>Sim, pets são bem-vindos na área externa do restaurante.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q"><span>Tem estacionamento?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p>Sim, o Velots conta com serviço de manobrista nos dias de funcionamento.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q"><span>Qual o horário de funcionamento nos fins de semana?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p>Sábados das 12h às 23h e domingos das 12h às 17h.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q"><span>Quais formas de pagamento são aceitas?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p>Cartões de crédito e débito, Pix e dinheiro.</p></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="contact" id="contato">
-  <div class="container contact-grid">
-    <div>
-      <span class="eyebrow reveal">CONTATO</span>
-      <h2 class="reveal">Venha almoçar ou jantar com a gente</h2>
+<!-- CONTACT -->
+<section class="contact-wrap" id="contato">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--gold);">Como chegar</span>
+      <h2 style="font-size:2rem; color:var(--ivory);">Contato e localização</h2>
+    </div>
+    <div class="contact-grid">
       <ul class="contact-list reveal">
         <li>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="9" r="2.4"/></svg>
-          <div><span class="label">Endereço</span>Rua do Farol, 245, Rio Vermelho, Salvador, BA, CEP 41940-060</div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          <div><span class="label">Endereço</span>Rua Harmonia, 456 — Vila Madalena, São Paulo - SP, 05435-000</div>
         </li>
         <li>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
-          <div><span class="label">Telefone</span><a href="tel:+557135558420">(71) 3555-8420</a></div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v2a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.11 2h2a2 2 0 0 1 2 1.72c.13.99.36 1.96.68 2.89a2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.19-1.25a2 2 0 0 1 2.11-.45c.93.32 1.9.55 2.89.68A2 2 0 0 1 22 16.92z"/></svg>
+          <div><span class="label">Telefone / WhatsApp</span><a href="tel:+5511912345678">(11) 91234-5678</a></div>
         </li>
         <li>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-          <div><span class="label">E-mail</span><a href="mailto:contato@marisqueiradodende.com.br">contato@marisqueiradodende.com.br</a></div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <div><span class="label">E-mail</span><a href="mailto:contato@velotsrestaurante.com.br">contato@velotsrestaurante.com.br</a></div>
         </li>
         <li>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-          <div>
-            <span class="label">Horários</span>
-            <table class="hours-table">
-              <tr><td>Terça a domingo</td><td>11h30 - 15h30</td></tr>
-              <tr><td>Terça a domingo</td><td>18h00 - 23h00</td></tr>
-              <tr><td>Segunda-feira</td><td>Fechado</td></tr>
-            </table>
-          </div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          <div><span class="label">Horário</span>Terça a sexta: 18h às 23h · Sábado: 12h às 23h · Domingo: 12h às 17h · Segunda: fechado</div>
         </li>
       </ul>
-    </div>
-    <div class="map-frame reveal">
-      <iframe src="https://www.google.com/maps?q=Rua+do+Farol+245+Rio+Vermelho+Salvador+BA&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização da Marisqueira do Dendê no mapa"></iframe>
+      <div class="map-frame reveal">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.0!2d-46.6913!3d-23.5548!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDMzJzE3LjMiUyA0NsKwNDEnMjguNyJX!5e0!3m2!1spt-BR!2sbr" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa do Velots Restaurante"></iframe>
+      </div>
     </div>
   </div>
 </section>
 
+<!-- FINAL CTA -->
 <section class="final-cta">
-  <div class="container">
-    <h2 class="reveal">Sua mesa de frente pro mar está esperando</h2>
-    <p class="reveal">Chama no WhatsApp e garanta seu lugar antes do pôr do sol.</p>
-    <a class="btn btn-whatsapp reveal" href="https://wa.me/5571998765432?text=Oi!%20Quero%20reservar%20uma%20mesa%20na%20Marisqueira%20do%20Dend%C3%AA" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.33c0-4.53 3.7-8.22 8.24-8.22 4.53 0 8.22 3.7 8.22 8.23 0 4.53-3.69 8.18-8.22 8.18Zm4.51-6.16c-.25-.12-1.46-.72-1.68-.8-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.96-.14.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.36-.77-1.85-.2-.5-.41-.42-.56-.43-.14 0-.31 0-.47 0-.17 0-.44.06-.66.31-.23.24-.87.85-.87 2.08 0 1.22.89 2.4 1.02 2.57.12.16 1.75 2.67 4.24 3.75.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.17-.47-.29Z"/></svg>
-      Chamar no WhatsApp
-    </a>
+  <div class="container reveal">
+    <h2>O cardápio muda pouco. A vontade de voltar, não.</h2>
+    <p>Dê uma olhada no ambiente, escolha os pratos que mais te chamam atenção e venha conhecer o Velots de perto.</p>
+    <a class="btn btn-primary" href="https://wa.me/5511912345678?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Velots%20e%20queria%20saber%20mais%20sobre%20o%20card%C3%A1pio%20e%20o%20ambiente." target="_blank" rel="noopener">Falar com o Velots</a>
   </div>
 </section>
 
 <footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <h4>Marisqueira do Dendê</h4>
-        <p>Moqueca de peixe e camarão, acarajé e frutos do mar no Rio Vermelho, Salvador, há 12 anos.</p>
-        <div class="social-row">
-          <a href="https://www.instagram.com/marisqueiradodende" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
-          </a>
-          <a href="#" target="_blank" rel="noopener" aria-label="Facebook">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 8h-2a2 2 0 0 0-2 2v10M8 13h5"/><circle cx="12" cy="12" r="9"/></svg>
-          </a>
-        </div>
-      </div>
-      <div>
-        <h4>Navegação</h4>
-        <ul>
-          <li><a href="#cardapio">Cardápio</a></li>
-          <li><a href="#diferenciais">Diferenciais</a></li>
-          <li><a href="#depoimentos">Depoimentos</a></li>
-          <li><a href="#contato">Contato</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contato</h4>
-        <ul>
-          <li>Rua do Farol, 245, Rio Vermelho, Salvador, BA</li>
-          <li><a href="tel:+557135558420">(71) 3555-8420</a></li>
-          <li><a href="mailto:contato@marisqueiradodende.com.br">contato@marisqueiradodende.com.br</a></li>
-        </ul>
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand">Velots Restaurante</div>
+      <p style="margin:0; max-width:320px;">Cozinha italiana contemporânea na Vila Madalena, São Paulo, desde 2016.</p>
+      <div class="footer-social">
+        <a href="https://instagram.com/velotsrestaurante" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a href="https://facebook.com/velotsrestaurante" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 8h2V5h-2a4 4 0 0 0-4 4v2H9v3h2v6h3v-6h2.5l.5-3H14V9a1 1 0 0 1 1-1z"/></svg>
+        </a>
       </div>
     </div>
-    <div class="footer-bottom">© 2026 Marisqueira do Dendê. Todos os direitos reservados.</div>
+    <div>
+      <span class="label" style="display:block; margin-bottom:10px; opacity:0.6;">Navegação</span>
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#ambiente">Ambiente</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    © <span id="year"></span> Velots Restaurante. Todos os direitos reservados.
   </div>
 </footer>
 
+<a class="wa-float" href="https://wa.me/5511912345678?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Velots%20e%20queria%20saber%20mais%20sobre%20o%20card%C3%A1pio%20e%20o%20ambiente." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.15 8.15 0 0 1-1.26-4.36c0-4.52 3.68-8.2 8.25-8.2 2.2 0 4.27.86 5.83 2.42a8.16 8.16 0 0 1 2.41 5.79c0 4.52-3.68 8.21-8.24 8.21z"/></svg>
+</a>
+
 <script>
-  // Header shadow on scroll
-  const header = document.getElementById('site-header');
-  window.addEventListener('scroll', () => {
-    header.classList.toggle('scrolled', window.scrollY > 10);
+  // mobile nav
+  const burger = document.getElementById('burgerBtn');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // faq accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    item.querySelector('.faq-q').addEventListener('click', () => {
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if(!wasOpen) item.classList.add('open');
+    });
   });
 
-  // Mobile menu toggle
-  const menuToggle = document.getElementById('menu-toggle');
-  const menu = document.getElementById('menu');
-  menuToggle.addEventListener('click', () => {
-    const isOpen = menu.classList.toggle('open');
-    menuToggle.setAttribute('aria-expanded', isOpen);
-  });
-  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    menu.classList.remove('open');
-    menuToggle.setAttribute('aria-expanded', 'false');
-  }));
-
-  // Scroll reveal
+  // reveal on scroll
   const revealEls = document.querySelectorAll('.reveal');
   const io = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        io.unobserve(entry.target);
-      }
-    });
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { threshold: 0.15 });
   revealEls.forEach(el => io.observe(el));
 
-  // FAQ accordion
-  document.querySelectorAll('.faq-item').forEach(item => {
-    const btn = item.querySelector('.faq-q');
-    const answer = item.querySelector('.faq-a');
-    btn.addEventListener('click', () => {
-      const isOpen = item.classList.contains('open');
-      document.querySelectorAll('.faq-item.open').forEach(other => {
-        other.classList.remove('open');
-        other.querySelector('.faq-a').style.maxHeight = null;
-      });
-      if (!isOpen) {
-        item.classList.add('open');
-        answer.style.maxHeight = answer.scrollHeight + 'px';
-      }
-    });
-  });
+  document.getElementById('year').textContent = new Date().getFullYear();
 </script>
 
 </body>
